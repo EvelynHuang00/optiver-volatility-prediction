@@ -1,0 +1,27 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Dataset and intermediate data
+data/
+*.parquet
+*.npz
+
+# Model checkpoints
+*.pt
+*.pth
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Credentials
+.env
+kaggle.json
+.kaggle/

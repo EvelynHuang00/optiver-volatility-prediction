@@ -1,0 +1,4 @@
+optimizer,learning_rate,batch_size,seed,architecture,depth,max_width,n_params,best_epoch,best_rmspe,final_rmspe,total_time,epochs_completed,status,representation,final_train_loss,final_val_loss,model
+RMSprop,0.001,512,42,"(64, 32, 32)",3,64,4641,,,,0.8651978329871781,0,diverged,Raw,,,
+RMSprop,0.001,512,42,"(64, 32, 32)",3,64,4641,25.0,0.24418550870858044,0.28153516348198115,23.413655833050143,30,completed,Standardized,0.0657528974362006,0.06124790757894516,
+RMSprop,0.001,512,42,"(64, 32, 32)",3,64,4641,28.0,0.24697575878924427,0.29042817891090367,21.9977820829954,30,completed,Log + Standardized,0.06423799617486553,0.062492456287145615,Depth 3
